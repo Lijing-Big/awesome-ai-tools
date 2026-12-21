@@ -58,6 +58,7 @@ Unified API for accessing 200+ AI models with pay-as-you-go pricing.
 | [Stable Diffusion](https://stability.ai) | Open source / self-host | Free |
 | [Leonardo AI](https://leonardo.ai) | Game assets | Free tier |
 | [Adobe Firefly](https://firefly.adobe.com) | Commercial safe | Free tier |
+| [Ace Data Cloud Studio](https://studio.acedata.cloud/) | Reference-photo edits and campaign image variants for small teams | Pay per use |
 
 ---
 
