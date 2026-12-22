@@ -97,6 +97,7 @@ Unified API for accessing 200+ AI models with pay-as-you-go pricing.
 - **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** — Autonomous AI agent
 - **[Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)** — Image gen GUI
 - **[Whisper](https://github.com/openai/whisper)** — Speech recognition
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** — MIT-licensed Go (Kratos) + React self-hosted AI API gateway / token relay with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing
 
 ---
 
