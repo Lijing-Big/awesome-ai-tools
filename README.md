@@ -46,6 +46,7 @@ Unified API for accessing 200+ AI models with pay-as-you-go pricing.
 | [HeyGen](https://heygen.com) | AI avatars / talking head | $29/mo |
 | [Sora](https://openai.com/sora) | High-quality generation | ChatGPT Plus |
 | [Synthesia](https://synthesia.io) | Corporate training videos | $22/mo |
+| [LobbyClip](https://www.lobbyclip.com/) | Short duo videos from two photos | $4.99/480p video; $8.99/720p video |
 
 ---
 
